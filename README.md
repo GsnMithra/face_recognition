@@ -1,6 +1,16 @@
-# face_recognition
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-dark.svg">
+  <img alt="face_recognition: recognises trained people in photos with a custom-trained YOLOv5 model." src=".github/readme/hero-light.svg">
+</picture>
 
 Recognises trained people in photos with a custom-trained YOLOv5 model. Includes the training notebook, a FastAPI inference service and a small full-stack web app.
+
+## How it works
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/how-it-works-dark.svg">
+  <img alt="How it works: label faces and train YOLOv5 in a notebook, save the weights; then upload an image to the FastAPI service, which detects faces and returns JSON or a boxed image." src=".github/readme/how-it-works-light.svg">
+</picture>
 
 ## Parts
 
